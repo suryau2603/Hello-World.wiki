@@ -17,8 +17,8 @@ In the following example, I will create a set of examples of different chapters 
 
 
 <div align="left">
-<a href="http://www.youtubr.com/watch?v=W0DM5lcj6mw">
-<img src="http://img.youtube.com/vi/W0DM5lcj6mw/o.jpg"style=:width:100%;">
+<a href="https://www.youtube.com/watch?v=W0DM5lcj6mw">
+<img src="http://img.youtube.com/vi/W0DM5lcj6mw/o.png"style=:width:100%;">
 </a>
 </div>
 
