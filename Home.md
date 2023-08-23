@@ -4,9 +4,6 @@ In the following example, I will create a set of examples of different chapters 
 * Description and Operation
 * Maintenance Practices
 * Servicing
-
-![](https://github.com/suryau2603/Hello-World/blob/main/2023-08-23_06-45-38.jpg)
-
 * Removal/Installation
 * Adjustment Test
 * Inspection Check
@@ -24,4 +21,8 @@ In the following example, I will create a set of examples of different chapters 
 <img src="http://img.youtube.com/vi/071jZ4cPbEQ/o.jpg"style=:width:100%;">
 </a>
 </div>
+
+![Enter 10=digit mobile number](https://github.com/suryau2603/Hello-World/blob/main/2023-08-23_06-45-38.jpg)
+
+aggvvsahvhvhs
 
