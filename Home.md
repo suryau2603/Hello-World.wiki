@@ -4,6 +4,7 @@ In the following example, I will create a set of examples of different chapters 
 * Description and Operation
 * Maintenance Practices
 * Servicing
+![](https://github.com/suryau2603/Hello-World/blob/main/2023-08-23_06-45-38.jpg)
 * Removal/Installation
 * Adjustment Test
 * Inspection Check
